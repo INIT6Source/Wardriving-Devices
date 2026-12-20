@@ -11,7 +11,7 @@ A curated catalog of commercially sold, assembled wardriving devices. Devices ma
 | [Biscuit Ultra](https://biscuitshop.us/products/biscuit-ultra) | Biscuit Shop | Model with external antenna connectors. |
 | [Biscuit Crumb](https://biscuitshop.us/products/biscuit-crumb) | Biscuit Shop | Compact scanner; can also serve as a satellite node. |
 | [WiFi Shuriken](https://shop.se.gfau.lt/products/wifi-shuriken) | Segfault’s Workbench | Controller and scanner system; select the complete configuration. |
-| [Piglet](https://www.midwestgadgets.org/product-page/piglet) | [Open-source project](https://github.com/hamspiced/piglet) | ESP32-based GPS logger. |
+| [Piglet](https://www.midwestgadgets.org/product-page/piglet) | [Hamspiced](https://github.com/hamspiced/piglet) | ESP32-based GPS logger. |
 | [SigBin Drive](https://sigbinlabs.com/products/sigbin-drive/) | SigBin Labs | Standalone dual-band logger. |
 | [AWOK Dual C5 Touch](https://lab401.com/collections/pentesting/products/awok-dual-touch-c5) | Lab401 | Dual-band wardriving accessory. |
 | [Marauder v8](https://justcallmekokollc.com/products/marauder-v8) | JustCallMeKoko | Dual-band ESP32-C5 handheld with GPS and microSD; battery sold separately. |
