@@ -14,6 +14,10 @@ A curated catalog of commercially sold, assembled wardriving devices. Devices ma
 | [Piglet](https://www.midwestgadgets.org/product-page/piglet) | [Open-source project](https://github.com/hamspiced/piglet) | ESP32-based GPS logger. |
 | [SigBin Drive](https://sigbinlabs.com/products/sigbin-drive/) | SigBin Labs | Standalone dual-band logger. |
 | [AWOK Dual C5 Touch](https://lab401.com/collections/pentesting/products/awok-dual-touch-c5) | Lab401 | Dual-band wardriving accessory. |
+| [Marauder v8](https://justcallmekokollc.com/products/marauder-v8) | JustCallMeKoko | Dual-band ESP32-C5 handheld with GPS and microSD; battery sold separately. |
+| [Marauder Mini v3](https://justcallmekokollc.com/products/esp32-marauder-mini-v3) | JustCallMeKoko | Compact dual-band ESP32-C5 handheld with GPS and microSD; battery sold separately. |
+| [ESP32 MAR-X-AUDER](https://dutchcyberworks.com/product/89/) | Dutch CyberWorks | Assembled 2.4 GHz handheld with GPS, rechargeable battery and storage. |
+| [SHARKDIV](https://m5shark.com/products/sharkdiv) | M5Shark | ESP32-S3 handheld with GPS and SD logging. |
 
 ## Contributing
 
