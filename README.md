@@ -1,6 +1,6 @@
 # Wardriving Devices
 
-A curated catalog of off-the-shelf wardriving devices and phones paired with wardriving apps. Some setups require power, storage, or a companion phone. None require soldering or a custom hardware build. Product links do not guarantee current stock.
+A curated catalog of off-the-shelf wardriving devices and host devices paired with wardriving accessories or apps. Some setups require power, storage, or a companion phone. None require soldering or a custom hardware build. Product links do not guarantee current stock.
 
 | Device or combination | Maker or source | Description |
 | --- | --- | --- |
@@ -13,13 +13,22 @@ A curated catalog of off-the-shelf wardriving devices and phones paired with war
 | [WiFi Shuriken](https://shop.se.gfau.lt/products/wifi-shuriken) | Segfault’s Workbench | Controller and scanner system; select the complete configuration. |
 | [Piglet](https://www.midwestgadgets.org/product-page/piglet) | Hamspiced | ESP32-based GPS logger. |
 | [SigBin Drive](https://sigbinlabs.com/products/sigbin-drive/) | SigBin Labs | Standalone dual-band logger. |
-| [AWOK Dual C5 Touch](https://lab401.com/collections/pentesting/products/awok-dual-touch-c5) | Lab401 | Dual-band wardriving accessory. |
 | [Marauder v8](https://justcallmekokollc.com/products/marauder-v8) | JustCallMeKoko | Dual-band ESP32-C5 handheld with GPS and microSD; battery sold separately. |
 | [Marauder Mini v3](https://justcallmekokollc.com/products/esp32-marauder-mini-v3) | JustCallMeKoko | Compact dual-band ESP32-C5 handheld with GPS and microSD; battery sold separately. |
 | [ESP32 MAR-X-AUDER](https://dutchcyberworks.com/product/89/) | Dutch CyberWorks | Assembled 2.4 GHz handheld with GPS, rechargeable battery and storage. |
 | [SHARKDIV](https://m5shark.com/products/sharkdiv) | M5Shark | ESP32-S3 handheld with GPS and SD logging. |
 | Android phone + [WiGLE WiFi Wardriving](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid) | WiGLE.net (app) | Uses the phone’s built-in Wi-Fi and GPS to log networks locally. Uploads to WiGLE.net are optional. |
 | Android phone + [Wardrive Go](https://play.google.com/store/apps/details?id=com.rocketgod.wardrive) | RocketGod (app) | Maps Wi-Fi networks, Bluetooth devices, and cell towers in real time. Supports optional uploads to WiGLE.net. |
+
+## Flipper Zero-based wardriving solutions
+
+These commercially assembled accessories require a Flipper Zero as the host. Additional storage or software may be required.
+
+| Device or combination | Maker or source | Description |
+| --- | --- | --- |
+| Flipper Zero + [AWOK Dual C5 Touch](https://lab401.com/collections/flipper-zero/products/awok-dual-touch-c5) | AWOK Dynamics / Lab401 | Dual-band Wi-Fi and BLE wardriving accessory with integrated GPS and touchscreen. |
+| Flipper Zero + [Scout Lite](https://www.pingequa.com/products/scout-lite) | PINGEQUA | ESP32-C5 dual-band Wi-Fi scanner with onboard GPS, microSD logging and SigRoam app support. |
+| Flipper Zero + [Yapper Board](https://rabbit-labs.com/product/the-rabbit-labs-yapper-board/) | Rabbit Labs | Assembled GPIO accessory with GPS and preinstalled ESP32 Wardriver firmware. |
 
 ## Devices no longer sold
 
@@ -32,6 +41,7 @@ A curated catalog of off-the-shelf wardriving devices and phones paired with war
 Submit an issue or pull request describing the setup’s documented wardriving capabilities.
 
 - For complete, commercially assembled devices, include the device name, manufacturer, and direct purchase link. For devices no longer sold, link to the original listing.
+- For a Flipper Zero accessory, include a direct product link and documented Wi-Fi survey and GPS logging support.
 - For a phone paired with a wardriving app, include the phone platform, app name, developer, and official download link.
 
 Exclude standalone phone listings, bare PCBs, assembly kits, general-purpose adapters, and DIY builds. Use devices lawfully and respect privacy.
