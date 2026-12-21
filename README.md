@@ -19,6 +19,7 @@ A curated catalog of off-the-shelf wardriving devices and phones paired with war
 | [ESP32 MAR-X-AUDER](https://dutchcyberworks.com/product/89/) | Dutch CyberWorks | Assembled 2.4 GHz handheld with GPS, rechargeable battery and storage. |
 | [SHARKDIV](https://m5shark.com/products/sharkdiv) | M5Shark | ESP32-S3 handheld with GPS and SD logging. |
 | Android phone + [WiGLE WiFi Wardriving](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid) | WiGLE.net (app) | Uses the phone’s built-in Wi-Fi and GPS to log networks locally. Uploads to WiGLE.net are optional. |
+| Android phone + [Wardrive Go](https://play.google.com/store/apps/details?id=com.rocketgod.wardrive) | RocketGod (app) | Maps Wi-Fi networks, Bluetooth devices, and cell towers in real time. Supports optional uploads to WiGLE.net. |
 
 ## Contributing
 
