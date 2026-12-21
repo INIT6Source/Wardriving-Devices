@@ -21,11 +21,17 @@ A curated catalog of off-the-shelf wardriving devices and phones paired with war
 | Android phone + [WiGLE WiFi Wardriving](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid) | WiGLE.net (app) | Uses the phone’s built-in Wi-Fi and GPS to log networks locally. Uploads to WiGLE.net are optional. |
 | Android phone + [Wardrive Go](https://play.google.com/store/apps/details?id=com.rocketgod.wardrive) | RocketGod (app) | Maps Wi-Fi networks, Bluetooth devices, and cell towers in real time. Supports optional uploads to WiGLE.net. |
 
+## Devices no longer sold
+
+| Device | Maker or source | Description |
+| --- | --- | --- |
+| [Mini ESP32 Wardriver](https://www.tindie.com/products/cod_segfault/mini-esp32-wardriver/) | Segfault’s Workbench | Compact version of Joseph Hewitt’s Wardriver with GPS, microSD storage, and USB-C power. Sold out on Tindie since August 4, 2023. |
+
 ## Contributing
 
 Submit an issue or pull request describing the setup’s documented wardriving capabilities.
 
-- For complete, commercially assembled devices, include the device name, manufacturer, and direct purchase link.
+- For complete, commercially assembled devices, include the device name, manufacturer, and direct purchase link. For devices no longer sold, link to the original listing.
 - For a phone paired with a wardriving app, include the phone platform, app name, developer, and official download link.
 
 Exclude standalone phone listings, bare PCBs, assembly kits, general-purpose adapters, and DIY builds. Use devices lawfully and respect privacy.
