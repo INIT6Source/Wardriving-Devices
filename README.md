@@ -39,6 +39,14 @@ These commercially assembled accessories require a Flipper Zero as the host. Add
 | --- | --- | --- |
 | [Mini ESP32 Wardriver](https://www.tindie.com/products/cod_segfault/mini-esp32-wardriver/) | Segfault’s Workbench | Compact version of Joseph Hewitt’s Wardriver with GPS, microSD storage, and USB-C power. Sold out on Tindie since August 4, 2023. |
 
+## Related commercial hardware (assembly required)
+
+These are exceptions to the off-the-shelf catalog, retained for reference. They are not verified ready-to-use products.
+
+| Device | Maker or source | Description |
+| --- | --- | --- |
+| [Signal Sleuth v1.1](https://463n7.io/products/signal-sleuth-pcb) | 463n7 | Modified [Joseph Hewitt Wardriver Rev3](https://wardriver.uk/) with two ESP32 modules, BW16 5 GHz support, GPS/GNSS and microSD logging. The verified vendor listing is for a bare PCB requiring additional components and assembly; a fully assembled commercial version has not been verified. |
+
 ## Contributing
 
 Submit an issue or pull request describing the setup’s documented wardriving capabilities.
