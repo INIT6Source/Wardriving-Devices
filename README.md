@@ -47,6 +47,12 @@ These are exceptions to the off-the-shelf catalog, retained for reference. They 
 | --- | --- | --- |
 | [Signal Sleuth v1.1](https://463n7.io/products/signal-sleuth-pcb) | 463n7 | Modified [Joseph Hewitt Wardriver Rev3](https://wardriver.uk/) with two ESP32 modules, BW16 5 GHz support, GPS/GNSS and microSD logging. The verified vendor listing is for a bare PCB requiring additional components and assembly; a fully assembled commercial version has not been verified. |
 
+## Original DIY wardriving projects
+
+| Device | Maker or source | Description |
+| --- | --- | --- |
+| [Wardriver Rev3](https://wardriver.uk/) | Joseph Hewitt | Dedicated ESP32-based wardriving platform with GPS, microSD logging and WiGLE-compatible exports. Original DIY project requiring assembly; not a verified off-the-shelf product. [Source code](https://github.com/JosephHewitt/wardriver_rev3). |
+
 ## Contributing
 
 Submit an issue or pull request describing the setup’s documented wardriving capabilities.
@@ -55,4 +61,4 @@ Submit an issue or pull request describing the setup’s documented wardriving c
 - For a Flipper Zero accessory, include a direct product link and documented Wi-Fi survey and GPS logging support.
 - For a phone paired with a wardriving app, include the phone platform, app name, developer, and official download link.
 
-Exclude standalone phone listings, bare PCBs, assembly kits, general-purpose adapters, and DIY builds. Use devices lawfully and respect privacy.
+Exclude standalone phone listings, bare PCBs, assembly kits, general-purpose adapters, and DIY builds from the off-the-shelf catalog; explicitly documented reference projects may appear in separate sections. Use devices lawfully and respect privacy.
