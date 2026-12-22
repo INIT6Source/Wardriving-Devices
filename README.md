@@ -8,6 +8,8 @@ A curated catalog of off-the-shelf wardriving devices and host devices paired wi
 | [C5 Wardriver v2](https://justcallmekokollc.com/products/c5-wardriver-v2) | JustCallMeKoko | Integrates the ESP32-C5 module directly into the board. |
 | [ESP32-C5 Quad Wardriver](https://archlabs.tech/products/archlabs-esp32-c5-quad-wardriver) | Arch Labs | A single rig containing four ESP32-C5 boards. |
 | [ESP32 Marauder Pocket Unit Mini V2](https://www.tindie.com/products/honeyhoneytrading/esp32-marauder-pocket-unit-mini-v2/) | HoneyHoneyTrading | Handheld Marauder device with built-in GPS. The listing specifies the **Mini V2**. |
+| [ESP32 Marauder Pocket Unit Slim Jim 5G](https://www.tindie.com/products/43015/) | HoneyHoneyTrading | Standalone ESP32-C5 dual-band Wi-Fi/BLE wardriver with GPS, touchscreen, battery and microSD. [Manufacturer manual](https://github.com/HoneyHoneyTeam/ESP32-Marauder-Pocket-Unit-Slim-Jim-5G); current stock unverified. |
+| [ESP32 Marauder Double Barrel 5G V3](https://www.tindie.com/products/honeyhoneytrading/esp32-marauder-double-barrel-5g/) | HoneyHoneyTrading | Two ESP32-C5 systems with shared GPS; one standalone touchscreen unit and one Flipper Zero-controlled unit. Both support concurrent wardriving when paired with a Flipper. [Manufacturer manual](https://github.com/HoneyHoneyTeam/ESP32.Marauder.Double.Barrel.5G.by.ESP32.C5); current stock unverified. |
 | [Biscuit Ultra](https://biscuitshop.us/products/biscuit-ultra) | Biscuit Shop | Model with external antenna connectors. |
 | [Biscuit Crumb](https://biscuitshop.us/products/biscuit-crumb) | Biscuit Shop | Compact scanner; can also serve as a satellite node. |
 | [WiFi Shuriken](https://shop.se.gfau.lt/products/wifi-shuriken) | Segfault’s Workbench | Controller and scanner system; select the complete configuration. |
@@ -29,6 +31,7 @@ These commercially assembled accessories require a Flipper Zero as the host. Add
 | Flipper Zero + [AWOK Dual C5 Touch](https://lab401.com/collections/flipper-zero/products/awok-dual-touch-c5) | AWOK Dynamics / Lab401 | Dual-band Wi-Fi and BLE wardriving accessory with integrated GPS and touchscreen. |
 | Flipper Zero + [Scout Lite](https://www.pingequa.com/products/scout-lite) | PINGEQUA | ESP32-C5 dual-band Wi-Fi scanner with onboard GPS, microSD logging and SigRoam app support. |
 | Flipper Zero + [Yapper Board](https://rabbit-labs.com/product/the-rabbit-labs-yapper-board/) | Rabbit Labs | Assembled GPIO accessory with GPS and preinstalled ESP32 Wardriver firmware. |
+| Flipper Zero + [ESP32-C5 Multi-Board](https://www.tindie.com/products/sometoms/flipper-zero-esp32-c5-multi-board/) | Rabbit-Labs EU | Dual-band Wi-Fi, integrated GPS and microSD logging with Marauder firmware. [Published hardware overview](https://www.cnx-software.com/2026/03/16/rabbit-labs-flipper-zero-esp32-c5-multi-board-features-cc1101-gps-and-dual-band-wi-fi-6/); current stock unverified. |
 
 ## Devices no longer sold
 
